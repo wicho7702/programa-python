@@ -29,7 +29,7 @@ def generar_informe(matriz_sesiones):
         print(f"{id_cliente:<15} {nivel:<15}")
 
 
-# Datos iniciales tomados de tu matriz
+# Datos iniciales tomados de la matriz
 # Formato: [ID del Cliente, Duración de la sesión (segundos), Número de clics]
 sesiones = [
     [1, 1200, 20],
